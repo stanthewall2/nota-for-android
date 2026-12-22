@@ -1,0 +1,200 @@
+  401 |                     const size_t pitch = word * 64 + std::countr_zero(bits);
+      |                                                    ~ ^~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/model/Track.h:406:44: warning: implicit conversion changes signedness: 'int' to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+  406 |             auto& state = outputExpression[pitch];
+      |                           ~~~~~~~~~~~~~~~~ ^~~~~
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/model/Track.h:408:43: warning: implicit conversion changes signedness: 'int' to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+  408 |             if (!(expressivePitches[pitch / 64] & bit)) state.dimensions = 0;
+      |                   ~~~~~~~~~~~~~~~~~ ~~~~~~^~~~
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/model/Track.h:409:37: warning: implicit conversion changes signedness: 'int' to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+  409 |             expressivePitches[pitch / 64] |= bit;
+      |             ~~~~~~~~~~~~~~~~~ ~~~~~~^~~~
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/model/Track.h:411:26: warning: implicit conversion changes signedness: 'int' to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+  411 |             state.values[dim] = value;
+      |             ~~~~~        ^~~
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/model/Track.h:413:74: warning: implicit conversion changes signedness: 'int' to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+  413 |         void forgetOutputExpression(int pitch) { expressivePitches[pitch / 64] &= ~(uint64_t{1} << (pitch % 64)); }
+      |                                                  ~~~~~~~~~~~~~~~~~ ~~~~~~^~~~
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/model/Track.h:607:72: warning: implicit conversion changes signedness: 'int32_t' (aka 'int') to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+  607 |         return midiSources_.empty() ? midiFromTrackId() : midiSources_[index];
+      |                                                           ~~~~~~~~~~~~ ^~~~~
+In file included from /home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/api/SessionAndIoApi.cpp:4:
+In file included from /home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/api/ApiImpl.h:6:
+In file included from /home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/core/EngineRuntime.h:19:
+In file included from /home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/model/EngineTypes.h:12:
+In file included from /home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/model/Graph.h:20:
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/model/SidechainRouting.h:44:22: warning: implicit conversion changes signedness: 'int32_t' (aka 'int') to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+   44 |             if (keys[i].track == consumerTrack) mask |= previousMasks[i];
+      |                 ~~~~ ^
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/model/SidechainRouting.h:44:71: warning: implicit conversion changes signedness: 'int32_t' (aka 'int') to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+   44 |             if (keys[i].track == consumerTrack) mask |= previousMasks[i];
+      |                                                         ~~~~~~~~~~~~~ ^
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/model/SidechainRouting.h:49:22: warning: implicit conversion changes signedness: 'int32_t' (aka 'int') to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+   49 |             if (keys[i] == Key{track, part}) return i;
+      |                 ~~~~ ^
+In file included from /home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/api/SessionAndIoApi.cpp:4:
+In file included from /home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/api/ApiImpl.h:6:
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/engine/src/core/EngineRuntime.h:850:44: warning: implicit conversion changes signedness: 'int32_t' (aka 'int') to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+  850 |             if (renderSidechainSlots_.keys[s].track == trackId) return true;
+      |                 ~~~~~~~~~~~~~~~~~~~~~      ^
+93 warnings generated.
+[339/356] Linking CXX shared library libnota_engine_core.so
+[340/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/nota_engine_session.cpp.o
+[341/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/nota_engine_takes.cpp.o
+[342/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/nota_engine_modulation.cpp.o
+[343/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/nota_engine_device.cpp.o
+[344/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/nota_engine_automation.cpp.o
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/c_abi/src/nota_engine_automation.cpp:262:96: warning: implicit conversion changes signedness: 'int32_t' (aka 'int') to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+  262 |     for (int32_t i = 0; i < std::min(n, cap); ++i) points[i] = {tmp[i].beat, tmp[i].value, tmp[i].curve};
+      |                                                                                            ~~~ ^
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/c_abi/src/nota_engine_automation.cpp:262:82: warning: implicit conversion changes signedness: 'int32_t' (aka 'int') to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+  262 |     for (int32_t i = 0; i < std::min(n, cap); ++i) points[i] = {tmp[i].beat, tmp[i].value, tmp[i].curve};
+      |                                                                              ~~~ ^
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/c_abi/src/nota_engine_automation.cpp:262:69: warning: implicit conversion changes signedness: 'int32_t' (aka 'int') to 'size_type' (aka 'unsigned long') [-Wsign-conversion]
+  262 |     for (int32_t i = 0; i < std::min(n, cap); ++i) points[i] = {tmp[i].beat, tmp[i].value, tmp[i].curve};
+      |                                                                 ~~~ ^
+3 warnings generated.
+[345/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/nota_engine_presets.cpp.o
+[346/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/nota_engine_audio.cpp.o
+[347/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/nota_engine_rack_device.cpp.o
+[348/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/nota_engine_midi_routing.cpp.o
+[349/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/nota_engine_rack_midi.cpp.o
+[350/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/nota_engine_rack.cpp.o
+[351/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/nota_engine_import.cpp.o
+[352/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/nota_engine_audition.cpp.o
+[353/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/nota_encoder.cpp.o
+[354/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/abi_pluginscanner.cpp.o
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/c_abi/src/abi_pluginscanner.cpp:269:69: warning: unused parameter 'uid' [-Wunused-parameter]
+  269 | extern "C" NOTA_API void nota_android_midi_device_added(const char* uid, const char* name, int32_t has_input,
+      |                                                                     ^
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/c_abi/src/abi_pluginscanner.cpp:269:86: warning: unused parameter 'name' [-Wunused-parameter]
+  269 | extern "C" NOTA_API void nota_android_midi_device_added(const char* uid, const char* name, int32_t has_input,
+      |                                                                                      ^
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/c_abi/src/abi_pluginscanner.cpp:269:100: warning: unused parameter 'has_input' [-Wunused-parameter]
+  269 | extern "C" NOTA_API void nota_android_midi_device_added(const char* uid, const char* name, int32_t has_input,
+      |                                                                                                    ^
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/c_abi/src/abi_pluginscanner.cpp:270:66: warning: unused parameter 'has_output' [-Wunused-parameter]
+  270 |                                                          int32_t has_output) {}
+      |                                                                  ^
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/c_abi/src/abi_pluginscanner.cpp:271:71: warning: unused parameter 'uid' [-Wunused-parameter]
+  271 | extern "C" NOTA_API void nota_android_midi_device_removed(const char* uid) {}
+      |                                                                       ^
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/c_abi/src/abi_pluginscanner.cpp:272:65: warning: unused parameter 'send' [-Wunused-parameter]
+  272 | extern "C" NOTA_API void nota_android_midi_set_sender(int32_t (*send)(const char*, const uint8_t*, int32_t)) {}
+      |                                                                 ^
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/c_abi/src/abi_pluginscanner.cpp:273:64: warning: unused parameter 'uid' [-Wunused-parameter]
+  273 | extern "C" NOTA_API void nota_android_midi_receive(const char* uid, const uint8_t* data, int32_t len) {}
+      |                                                                ^
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/c_abi/src/abi_pluginscanner.cpp:273:84: warning: unused parameter 'data' [-Wunused-parameter]
+  273 | extern "C" NOTA_API void nota_android_midi_receive(const char* uid, const uint8_t* data, int32_t len) {}
+      |                                                                                    ^
+/home/runner/work/nota-for-android/nota-for-android/src/native/nota.engine/modules/c_abi/src/abi_pluginscanner.cpp:273:98: warning: unused parameter 'len' [-Wunused-parameter]
+  273 | extern "C" NOTA_API void nota_android_midi_receive(const char* uid, const uint8_t* data, int32_t len) {}
+      |                                                                                                  ^
+9 warnings generated.
+[355/356] Building CXX object modules/c_abi/CMakeFiles/nota_engine.dir/src/nota_engine_custom.cpp.o
+[356/356] Linking CXX shared library libnota_engine.so
+  Determining projects to restore...
+  Restored /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Engine/Nota.Engine.csproj (in 87 ms).
+  Restored /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Application/Nota.Application.csproj (in 21 ms).
+  Restored /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Presentation/Nota.Presentation.csproj (in 926 ms).
+  Restored /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Infrastructure/Nota.Infrastructure.csproj (in 926 ms).
+  Restored /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Remote/Nota.Remote.csproj (in 2 ms).
+  Restored /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Mcp/Nota.Mcp.csproj (in 1.2 sec).
+  Restored /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Scripting/Nota.Scripting.csproj (in 1.04 sec).
+  Restored /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj (in 7.91 sec).
+  Nota.Engine -> /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Engine/bin/Release/net10.0/Nota.Engine.dll
+  
+  added 46 packages in 2s
+  
+  > nota-remote@1.0.0 build
+  > vite build
+  
+  [33m(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+    - import "./types" without a file extension (src/lib/palette.ts:7:33). Add the file extension
+  Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.[39m
+  [36mvite v8.3.2 [32mbuilding client environment for production...[36m[39m
+  transforming...
+  ✓ 153 modules transformed.
+  rendering chunks...
+  computing gzip size...
+  ../../managed/Nota.Remote/wwwroot/index.html                   1.91 kB │ gzip:  0.97 kB
+  ../../managed/Nota.Remote/wwwroot/assets/index-C4hM3f5e.css   55.71 kB │ gzip: 10.35 kB
+  ../../managed/Nota.Remote/wwwroot/assets/index-BzeIvtOy.js   131.92 kB │ gzip: 45.58 kB
+  
+  [32m✓ built in 685ms[39m
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Application/Browser/SampleFolderRules.cs(83,38): warning CS8604: Possible null reference argument for parameter 'path' in 'string SampleFolderRules.Normalize(string path)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Application/Nota.Application.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Application/Palette/CommandRegistry.cs(93,9): warning CS8602: Dereference of a possibly null reference. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Application/Nota.Application.csproj]
+  Nota.Application -> /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Application/bin/Release/net10.0/Nota.Application.dll
+  Nota.Remote -> /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Remote/bin/Release/net10.0/Nota.Remote.dll
+  Nota.Presentation -> /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Presentation/bin/Release/net10.0/Nota.Presentation.dll
+  Nota.Mcp -> /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Mcp/bin/Release/net10.0/Nota.Mcp.dll
+  Nota.Scripting -> /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Scripting/bin/Release/net10.0/Nota.Scripting.dll
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Infrastructure/Languages/LanguageCatalog.cs(120,45): warning CS8619: Nullability of reference types in value of type 'Dictionary<string, string>' doesn't match target type 'Dictionary<string, string?>'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Infrastructure/Nota.Infrastructure.csproj]
+  Nota.Infrastructure -> /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Infrastructure/bin/Release/net10.0/Nota.Infrastructure.dll
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DownloadJobs.cs(25,31): warning CS1570: XML comment has badly formed XML -- 'End tag 'summary' does not match the start tag 'id'.' [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DownloadJobs.cs(26,1): warning CS1570: XML comment has badly formed XML -- 'Expected an end tag for element 'id'.' [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DownloadJobs.cs(26,1): warning CS1570: XML comment has badly formed XML -- 'Expected an end tag for element 'summary'.' [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/MainWindow.Detail.cs(1657,27): warning CS0108: 'MainWindow.Height(RowDefinition)' hides inherited member 'Window.Height'. Use the new keyword if hiding was intended. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/MixerView.cs(923,27): warning CS0108: 'MixerView.Tag(string, double, double, double, string)' hides inherited member 'Control.Tag'. Use the new keyword if hiding was intended. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/MixerWindow.cs(23,27): warning CS0108: 'MixerWindow.Host' hides inherited member 'Window.Host'. Use the new keyword if hiding was intended. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/ModularWindow.cs(16,27): warning CS0108: 'ModularWindow.Host' hides inherited member 'Window.Host'. Use the new keyword if hiding was intended. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Mosaic/MosaicViews.cs(49,31): warning CS0108: 'MosaicZoneMap.KeyDown' hides inherited member 'InputElement.KeyDown'. Use the new keyword if hiding was intended. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Mosaic/MosaicViews.cs(49,40): warning CS0108: 'MosaicZoneMap.KeyUp' hides inherited member 'InputElement.KeyUp'. Use the new keyword if hiding was intended. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Mosaic/MosaicViews.cs(340,27): warning CS0108: 'MosaicCurveView.SetValue' hides inherited member 'AvaloniaObject.SetValue(AvaloniaProperty, object?, BindingPriority)'. Use the new keyword if hiding was intended. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Scripting/PatchEditor.cs(275,18): warning CS0108: 'PatchEditor.Show()' hides inherited member 'Window.Show()'. Use the new keyword if hiding was intended. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/App.axaml.cs(440,47): warning CS8604: Possible null reference argument for parameter 'path' in 'TranslationTable? NotaLanguages.FromFile(string path, out string? error)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/ArrangementView.cs(3119,91): warning CS8602: Dereference of a possibly null reference. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/BrowserView.cs(1521,48): warning CS0618: 'TextBox.Watermark' is obsolete: 'Use PlaceholderText instead.' [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Skins/SkinPreviewRenderer.cs(300,9): warning CS0618: 'Bitmap.Save(Stream, int?)' is obsolete: 'Use the overload accepting BitmapEncoderOptions instead.' [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Skins/SkinPreviewRenderer.cs(310,9): warning CS0618: 'Bitmap.Save(Stream, int?)' is obsolete: 'Use the overload accepting BitmapEncoderOptions instead.' [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Skins/SampleScene.cs(48,18): warning CS8602: Dereference of a possibly null reference. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Scripting/PatchBox.Formula.cs(67,23): warning CS0618: 'TextBox.Watermark' is obsolete: 'Use PlaceholderText instead.' [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/LinuxFileDialogs.cs(120,25): warning CS8604: Possible null reference argument for parameter 'arg' in 'Task<T> Func<IStorageProvider, Task<T>>.Invoke(IStorageProvider arg)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/LinuxFileDialogs.cs(66,9): warning CS0162: Unreachable code detected [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/PluginCard.cs(351,36): warning CS0618: 'TextBox.Watermark' is obsolete: 'Use PlaceholderText instead.' [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/PluginCard.cs(414,75): warning CS8604: Possible null reference argument for parameter 'target' in 'int? WheelInput.Step(PointerWheelEventArgs e, object target, int part = 0)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Midi/ChordMidiBody.cs(390,80): warning CS8604: Possible null reference argument for parameter 'target' in 'int? WheelInput.Step(PointerWheelEventArgs e, object target, int part = 0)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Midi/ScaleMidiBody.cs(330,78): warning CS8604: Possible null reference argument for parameter 'target' in 'int? WheelInput.Step(PointerWheelEventArgs e, object target, int part = 0)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Midi/ScaleMidiBody.cs(374,41): warning CS8604: Possible null reference argument for parameter 'target' in 'int? WheelInput.Step(PointerWheelEventArgs e, object target, int part = 0)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Midi/ScaleMidiBody.cs(412,81): warning CS8604: Possible null reference argument for parameter 'target' in 'int? WheelInput.Step(PointerWheelEventArgs e, object target, int part = 0)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Instruments/ExternalMidiInstrumentCard.cs(120,20): warning CS8602: Dereference of a possibly null reference. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Instruments/ExternalMidiInstrumentCard.cs(121,101): warning CS8604: Possible null reference argument for parameter 'saved' in 'string ExternalMidiInstrumentCard.PortName(MidiIo midi, string uid, string saved)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Instruments/ExternalMidiInstrumentCard.cs(160,27): warning CS8602: Dereference of a possibly null reference. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Instruments/ExternalMidiInstrumentCard.cs(161,95): warning CS8604: Possible null reference argument for parameter 'saved' in 'string ExternalMidiInstrumentCard.PortName(MidiIo midi, string uid, string saved)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Instruments/GrainInstrumentCard.cs(313,76): warning CS8604: Possible null reference argument for parameter 'target' in 'int? WheelInput.Step(PointerWheelEventArgs e, object target, int part = 0)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Instruments/PendulumInstrumentCard.cs(475,36): warning CS8604: Possible null reference argument for parameter 'target' in 'int? WheelInput.Step(PointerWheelEventArgs e, object target, int part = 0)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Bodies/VintageDeviceBody.cs(245,40): warning CS8604: Possible null reference argument for parameter 'target' in 'int? WheelInput.Step(PointerWheelEventArgs e, object target, int part = 0)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Bodies/ValveDeviceBody.cs(256,40): warning CS8604: Possible null reference argument for parameter 'target' in 'int? WheelInput.Step(PointerWheelEventArgs e, object target, int part = 0)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/MainWindow.Controllers.cs(83,106): warning CS8604: Possible null reference argument for parameter 'item' in 'void AvaloniaList<Control>.Insert(int index, Control item)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Bodies/ChamberDeviceBody.cs(124,16): warning CS8321: The local function 'PreSec' is declared but never used [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/DeviceCards/Instruments/MosaicInstrumentCard.cs(305,40): warning CS8604: Possible null reference argument for parameter 'target' in 'int? WheelInput.Step(PointerWheelEventArgs e, object target, int part = 0)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/PianoRollView.cs(4003,56): warning CS8602: Dereference of a possibly null reference. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/MainWindow.Files.cs(400,34): warning CS0649: Field 'MainWindow._pickProjectPath' is never assigned to, and will always have its default value null [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/ArrangementView.cs(121,60): warning CS1734: XML comment on 'ArrangementView.HeaderRowHeight(ArrangementView.TrackVM)' has a paramref tag for 'i', but there is no parameter by that name [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/ArrangementView.cs(152,59): warning CS1734: XML comment on 'ArrangementView.Locate' has a paramref tag for 'trackId', but there is no parameter by that name [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/ArrangementView.cs(322,59): warning CS0419: Ambiguous reference in cref attribute: 'Refresh'. Assuming 'Nota.App.ArrangementView.Refresh(bool)', but could have also matched other overloads including 'Nota.App.ArrangementView.Refresh(bool, bool)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/ArrangementView.cs(1108,25): warning CS1734: XML comment on 'ArrangementView.RecordPreview' has a paramref tag for 'rebuildHeaders', but there is no parameter by that name [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Controls/ValueEntry.cs(75,39): warning CS1734: XML comment on 'ValueEntry.AttachPlainReadout(TextBlock, Action<string>)' has a paramref tag for 'control', but there is no parameter by that name [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Controls/ValueEntry.cs(76,41): warning CS1734: XML comment on 'ValueEntry.AttachPlainReadout(TextBlock, Action<string>)' has a paramref tag for 'menu', but there is no parameter by that name [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Controls/ValueEntry.cs(77,29): warning CS0419: Ambiguous reference in cref attribute: 'MenuItems'. Assuming 'Nota.App.ValueEntry.MenuItems(Avalonia.Controls.Control, Nota.App.ValueField)', but could have also matched other overloads including 'Nota.App.ValueEntry.MenuItems(Avalonia.Controls.Control)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Features/Preferences/AppearanceSection.cs(18,29): warning CS1734: XML comment on 'AppearanceSection' has a paramref tag for 'hasMenuKey', but there is no parameter by that name [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/GraphicsStartup.cs(26,59): warning CS0419: Ambiguous reference in cref attribute: 'Read'. Assuming 'Nota.App.GraphicsStartup.Read(string[])', but could have also matched other overloads including 'Nota.App.GraphicsStartup.Read(string[], string)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/MainWindow.Gamepad.cs(15,16): warning CS1574: XML comment has cref attribute 'PlayheadUpdated' that could not be resolved [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/MidiLearn.cs(73,71): warning CS1574: XML comment has cref attribute 'AutomationTarget' that could not be resolved [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/ProgressWindow.cs(34,24): warning CS0419: Ambiguous reference in cref attribute: 'RunAsync'. Assuming 'Nota.App.ProgressWindow.RunAsync(Nota.App.Window, string, string, System.Func<System.IProgress<Nota.App.ProgressReport>, System.Threading.Tasks.Task>)', but could have also matched other overloads including 'Nota.App.ProgressWindow.RunAsync(Nota.App.Window, string, string, System.Func<System.IProgress<Nota.App.ProgressReport>, System.Threading.CancellationToken, System.Threading.Tasks.Task>)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Theme/NotaSkin.cs(188,43): warning CS0419: Ambiguous reference in cref attribute: 'Reapply'. Assuming 'Nota.App.NotaSkin.Reapply()', but could have also matched other overloads including 'Nota.App.NotaSkin.Reapply(Avalonia.Visual)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Theme/NotaThemeService.cs(181,40): warning CS0419: Ambiguous reference in cref attribute: 'RenderScoped'. Assuming 'Nota.App.NotaThemeService.RenderScoped(Nota.App.NotaColourTheme, bool, System.Action, Nota.Application.Look?)', but could have also matched other overloads including 'Nota.App.NotaThemeService.RenderScoped(Nota.App.NotaColourTheme, bool, Nota.Application.Look?, System.Action)'. [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Android/UiPump.cs(10,6): warning CA2255: The 'ModuleInitializer' attribute is only intended to be used in application code or advanced source generator scenarios (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2255) [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Android/TouchGestures.cs(28,6): warning CA2255: The 'ModuleInitializer' attribute is only intended to be used in application code or advanced source generator scenarios (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2255) [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Android/AndroidMidi.cs(61,13): warning CA1422: This call site is reachable on: 'Android' 28.0 and later. 'MidiManager.RegisterDeviceCallback(MidiManager.DeviceCallback?, Handler?)' is obsoleted on: 'android' 33.0 and later. (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1422) [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Android/AndroidApp.cs(142,25): warning CA1416: This call site is reachable on: 'Android' 28.0 and later. 'Settings.ActionManageAllFilesAccessPermission' is only supported on: 'android' 30.0 and later. (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1416) [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Android/AndroidApp.cs(136,21): warning CA1416: This call site is reachable on: 'Android' 28.0 and later. 'Settings.ActionManageAppAllFilesAccessPermission' is only supported on: 'android' 30.0 and later. (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1416) [/home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/Nota.App.csproj]
+  Nota.App -> /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.App/bin/Release/net10.0-android/Nota.App.dll
+  Nota.Engine -> /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Engine/bin/Release/net10.0/Nota.Engine.dll
+  Nota.Application -> /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Application/bin/Release/net10.0/Nota.Application.dll
+  Nota.Mcp -> /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Mcp/bin/Release/net10.0/Nota.Mcp.dll
+  Nota.Remote -> /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Remote/bin/Release/net10.0/Nota.Remote.dll
+  Nota.Presentation -> /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Presentation/bin/Release/net10.0/Nota.Presentation.dll
+  Nota.Infrastructure -> /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Infrastructure/bin/Release/net10.0/Nota.Infrastructure.dll
+  Nota.Scripting -> /home/runner/work/nota-for-android/nota-for-android/src/managed/Nota.Scripting/bin/Release/net10.0/Nota.Scripting.dll
